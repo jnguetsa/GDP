@@ -1,0 +1,11 @@
+streamlit==1.58.0
+plotly==6.8.0
+pandas
+openpyxl
+xlrd==1.2.0
+reportlab
+altair==4.2.2
+
+# PostgreSQL
+psycopg2-binary
+python-dotenv

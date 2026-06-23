@@ -1,0 +1,32 @@
+# Variables d'environnement — NE JAMAIS COMMITTER
+.env
+
+# Base SQLite locale
+*.db
+*.db-shm
+*.db-wal
+
+# Backups
+backups/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs temporaires
+*.log
+streamlit_run*.log
+
+# Captures d'écran et scripts de dev temporaires
+screenshot_*.png
+take_screenshots.py
+
+# IDE
+.idea/
+.vscode/

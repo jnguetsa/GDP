@@ -1,0 +1,25 @@
+﻿No;Nom;Département;Jours ouvrés;Jours présents;Jours absents;Taux présence (%);Taux absentéisme (%);Nb retards;Total retard (min);Moy retard (min);Max retard (min);Jour retard max
+1;TECH;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+2;YOGOUM L;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+3;MDE JULES;Dept1;21;15;6;71.4;28.6;0;0;0;0;
+4;KUIHANE WILL;Dept1;21;1;20;4.8;95.2;0;0;0;0;
+5;ZULIATOU A;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+6;NGAHANE O;Dept1;21;16;5;76.2;23.8;0;0;0;0;
+7;LEUKWI M;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+8;TCHATCHO R;Dept1;21;16;5;76.2;23.8;0;0;0;0;
+9;KUIZE S;Dept1;21;12;9;57.1;42.9;0;0;0;0;
+10;ALIOU O;Dept1;21;14;7;66.7;33.3;0;0;0;0;
+11;SALAMATOU A;Dept1;21;4;17;19.0;81.0;0;0;0;0;
+12;ZENABOU;Dept1;21;13;8;61.9;38.1;0;0;0;0;
+13;KUIKEU C;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+14;TATLA R;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+15;GNIAYE I;Dept1;21;8;13;38.1;61.9;0;0;0;0;
+16;NGUEUO C;Dept1;21;1;20;4.8;95.2;0;0;0;0;
+17;TCHAKOUNTE B;Dept1;21;10;11;47.6;52.4;0;0;0;0;
+18;ALIOU G;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+19;ABDOULAYE R;Dept1;21;1;20;4.8;95.2;0;0;0;0;
+20;TCHOUAKUI E;Dept1;21;0;21;0.0;100.0;0;0;0;0;
+21;TIKANGWA C;Dept1;21;9;12;42.9;57.1;0;0;0;0;
+22;FADIMATOU D;Dept1;21;12;9;57.1;42.9;0;0;0;0;
+23;MOGUEM STELL;Dept1;21;4;17;19.0;81.0;0;0;0;0;
+24;NOUMEDEM;Dept1;21;0;21;0.0;100.0;0;0;0;0;

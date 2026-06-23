@@ -1,0 +1,5 @@
+AttributeError: module 'db' has no attribute 'get_pointages_retard'
+Traceback:
+File "C:\Users\mirre\Desktop\GDP\app.py", line 506, in <module>
+    pointages = db.get_pointages_retard(sel_annee, sel_mois, sel_dept)
+                ^^^^^^^^^^^^^^^^^^^^^^^exec
